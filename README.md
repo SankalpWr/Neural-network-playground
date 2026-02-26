@@ -1,6 +1,10 @@
 # Neural-network-playground
 
 
+Video Explaination - https://loom.com/share/folder/30286551a4f5498b8bd9d9f6b7ae36a2
+
+
+
 https://dlmastery.github.io/neural-network-playground/
 
 Collabs:
@@ -80,6 +84,5 @@ https://drive.google.com/file/d/1vz5TnnuSeVPxgOJ3AH35aM1oNI32jvWF/view?usp=shari
 
 
 
-Video Explaination - https://loom.com/share/folder/30286551a4f5498b8bd9d9f6b7ae36a2
 
 
